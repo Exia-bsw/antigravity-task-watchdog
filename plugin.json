@@ -1,0 +1,4 @@
+{
+  "name": "antigravity-task-watchdog",
+  "description": "Global Antigravity rule that attaches a schedule + TimerCondition watchdog countdown to every long-running background task so silent hangs never go unnoticed."
+}

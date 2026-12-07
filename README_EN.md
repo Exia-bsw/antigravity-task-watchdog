@@ -45,11 +45,11 @@ Clone into your global Antigravity plugins directory:
 
 - **macOS / Linux**:
   ```bash
-  git clone https://github.com/Exia-bsw/Happy_Test_cat.git ~/.gemini/config/plugins/antigravity-task-watchdog
+  git clone https://github.com/Exia-bsw/antigravity-task-watchdog.git ~/.gemini/config/plugins/antigravity-task-watchdog
   ```
 - **Windows (PowerShell)**:
   ```powershell
-  git clone https://github.com/Exia-bsw/Happy_Test_cat.git "$env:USERPROFILE\.gemini\config\plugins\antigravity-task-watchdog"
+  git clone https://github.com/Exia-bsw/antigravity-task-watchdog.git "$env:USERPROFILE\.gemini\config\plugins\antigravity-task-watchdog"
   ```
 
 ### Option 2: Copy as a Global Rule
@@ -64,6 +64,10 @@ Append the contents of [rules/AGENTS.md](./rules/AGENTS.md) to your global rules
 Copy [rules/AGENTS.md](./rules/AGENTS.md) into your project's `AGENTS.md` / `GEMINI.md` (or `.agents/rules/`).
 
 ---
+
+## Acknowledgements
+
+Special thanks to my good brother **Baoqiang (宝强)** — he made me realize this watchdog countdown pattern is genuinely worth sharing with others.
 
 ## License
 

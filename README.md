@@ -45,11 +45,11 @@ flowchart TD
 
 - **Windows (PowerShell)**:
   ```powershell
-  git clone https://github.com/Exia-bsw/Happy_Test_cat.git "$env:USERPROFILE\.gemini\config\plugins\antigravity-task-watchdog"
+  git clone https://github.com/Exia-bsw/antigravity-task-watchdog.git "$env:USERPROFILE\.gemini\config\plugins\antigravity-task-watchdog"
   ```
 - **macOS / Linux**:
   ```bash
-  git clone https://github.com/Exia-bsw/Happy_Test_cat.git ~/.gemini/config/plugins/antigravity-task-watchdog
+  git clone https://github.com/Exia-bsw/antigravity-task-watchdog.git ~/.gemini/config/plugins/antigravity-task-watchdog
   ```
 
 ### 方式二：仅复制为全局规则文件
@@ -83,6 +83,10 @@ antigravity-task-watchdog/
 ├── README_EN.md       # English Documentation
 └── LICENSE            # MIT License
 ```
+
+## 致谢
+
+特别感谢我的好兄弟 **「宝强」** —— 是他让我意识到这个防卡死倒计时思路具有很好的分享价值，促成了这个开源项目的诞生。
 
 ## License
 
